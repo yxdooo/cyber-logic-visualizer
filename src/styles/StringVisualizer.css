@@ -1,0 +1,100 @@
+.string-visualizer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  padding: 24px;
+}
+
+.crypto-row-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row-title {
+  font-size: 0.75rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.crypto-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Cyber Character Box */
+.crypto-box {
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 10px;
+  min-width: 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.char-display {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f8fafc;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.binary-display {
+  font-size: 0.65rem;
+  font-family: monospace;
+  letter-spacing: 1px;
+  color: #475569;
+}
+
+.bit-1 { color: #3b82f6; font-weight: bold; }
+.bit-0 { color: #475569; }
+
+/* Status Colors */
+.crypto-box.processing {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.1);
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.2);
+}
+
+.crypto-box.done {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.05);
+}
+
+/* Box Type Accents */
+.input-box.done .char-display { color: #60a5fa; }
+.key-box.done .char-display { color: #c084fc; }
+.result-box.done .char-display { color: #34d399; }
+
+.crypto-operator {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #475569;
+  letter-spacing: 0.1em;
+  padding-left: 4px;
+}
+
+/* Terminal Log Area */
+.crypto-terminal-log {
+  margin-top: 20px;
+  background: rgba(0, 0, 0, 0.4);
+  border-left: 3px solid #3b82f6;
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+}
+
+.terminal-prompt {
+  color: #3b82f6;
+  font-weight: bold;
+}

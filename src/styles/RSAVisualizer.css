@@ -1,0 +1,158 @@
+.rsa-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.rsa-module, .zone {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  width: 100%;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.rsa-module h3, .zone h4 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #f8fafc;
+  font-family: monospace;
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+}
+
+.math-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.math-item {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-family: monospace;
+  color: #cbd5e1;
+}
+
+.math-item.highlight {
+  background: rgba(96, 165, 250, 0.15);
+  color: #60a5fa;
+  border: 1px solid rgba(96, 165, 250, 0.3);
+}
+
+.key-highlight {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-family: monospace;
+  font-weight: bold;
+  width: 100%;
+}
+
+.key-highlight.public {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbd38d;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.key-highlight.private {
+  background: rgba(34, 197, 94, 0.15);
+  color: #86efac;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+/* Pipelines */
+.pipeline-container {
+  height: 40px;
+  width: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.pipeline-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.pipeline-flow {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(to bottom, transparent, #f59e0b, transparent);
+  filter: drop-shadow(0 0 8px #f59e0b);
+}
+
+.cipher-zones {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+  align-items: center;
+}
+
+.pipeline-horizontal {
+  height: 4px;
+  width: 40px;
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+  flex-shrink: 0;
+}
+
+.pipeline-flow.decrypt-flow {
+  height: 100%;
+  width: 50%;
+  top: 0;
+  background: linear-gradient(to right, transparent, #22c55e, transparent);
+  filter: drop-shadow(0 0 8px #22c55e);
+}
+
+/* Math inside zones */
+.math-formula {
+  font-family: monospace;
+  color: #94a3b8;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.cipher-result {
+  font-family: monospace;
+  font-size: 1.1rem;
+  color: #e2e8f0;
+}
+
+.arrow {
+  color: #64748b;
+  margin: 0 8px;
+}
+
+.encrypted-text {
+  color: #fcd34d;
+}
+
+.decrypted-text {
+  color: #86efac;
+}
+
+/* Terminal */
+.crypto-terminal-log {
+  margin-top: 10px;
+  width: 100%;
+}
